@@ -44,6 +44,7 @@ Filter on [Explore → automation](/explore?tag=automation).
 
 - [Autopilot](https://autopilothq.com) - brings the customer data platform, customer journey marketing, and customer journey analytics together to grow your SaaS business
 - [BacklinkGenie](https://backlinkgenie.com) - AI outreach agent for link building: finds blog posts where your product fits, writes one plain-text pitch per post and sends it from a separate warmed-up mailbox, with follow-ups that stop on reply
+- [BestAffiliatePrograms Embeddable Comparator Widget](https://github.com/founden-bot/high-paying-affiliate-programs/tree/main/embed-widget) - Free, no-signup embeddable affiliate earnings and EPC comparator widget for SaaS, AI tools, hosting, and finance newsletters and creator blogs (auto-resizing script, iframe, live SVG cards for email/Markdown, and keyless JSON API). Built by the submitter.
 - [Braze](https://www.braze.com/) - Customer engagement platform for cross-channel messaging and journeys.
 - [Customer.io](https://customer.io) - Build your dream messaging workflows (send targeted emails, push notifications, and SMS (Indie Hacker))
 - [Datacircle](https://datacircle.dev) - Find the best GTM APIs. We benchmark all the GTM APIs and we put the results on our website.
